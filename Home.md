@@ -10,4 +10,6 @@ Everyone loves food, and nothing makes food better than condiments. Hot sauce is
 
 Tools
 
+A variety of tools were used to build this website. We utilized bootstrap, JavaScript, HTML, and CSS. 
+
 Hosting
