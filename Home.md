@@ -10,6 +10,6 @@ Everyone loves food, and nothing makes food better than condiments. Hot sauce is
 
 Tools
 
-A variety of tools were used to build this website. We utilized bootstrap, JavaScript, HTML, and CSS. 
+A variety of tools were used to build this website. We utilized Bootstrap, JavaScript, HTML, and CSS, and JQuery. The UI elements, such as the navigation bar and member profiles, were implemented using Bootstrap.  
 
 Hosting
