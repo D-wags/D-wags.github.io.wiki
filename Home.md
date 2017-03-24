@@ -10,8 +10,8 @@ Everyone loves food, and nothing makes food better than condiments. Hot sauce is
 
 Tools
 
-A variety of tools were used to build this website. We utilized HTML to build the entire site, Cascading Style Sheets and the Bootstrap content delivery network for page formatting and styling, JavaScript and jQuery for control of the scoville pepper image scale. Several UI elements, such as the navigation bar and member profiles, were also implemented using Bootstrap. Git/Github was also used for source code control.  
+A variety of tools were used to build this website. We utilized standard Hypertext Markup Language (HTML) to build the entire site, Cascading Style Sheets (CSS) and the Bootstrap content delivery network for page formatting and styling and JavaScript and jQuery for display of the Scoville pepper image scale. Several UI elements, such as the navigation bar and member profiles, were also implemented using Bootstrap. Git/Github was also used for source code control.  Issues were monitored via the github issue tracker and our group effectively communicated using a github integrated slack channel.
 
 Hosting
 
-The domain name hotsaucemanifesto.me was acquired from namecheap.com and linked to the site which is hosted using github pages at d-wags.github.io.
+The site is hosted using github pages at the URL: d-wags.github.io. The domain name hotsaucemanifesto.me was acquired from namecheap.com and linked to the site by including a CNAME file in the public repository of the same name. 
