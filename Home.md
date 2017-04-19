@@ -28,28 +28,45 @@ The site is hosted using github pages at the URL: d-wags.github.io. The domain n
 
 ### User Stories
 
-1    
-     It would be convenient when searching if the HTML tables were sortable. Sorting would ideally occur on any column in 
-     ascending/descending order.
+    
+1    It would be convenient when searching if the HTML tables were sortable. Sorting would ideally occur on any column in 
+     ascending/descending order.  
+
      Estimated time to completion: 4 hrs 
  
      Actual time to completion: 5 hrs  
 
 
-2    
-    An eye-catching index page that piques the user's interest when they initially land on the site encouraging them to 
-     further explore.
+    
+2    An eye-catching index page that piques the user's interest when they initially land on the site encouraging them to 
+     further explore.  
+
      Estimated time to completion: 4 hrs  
 
      Actual time to completion: 4 hrs  
 
 
-3    
-     It would be nice for the site to link to other pertinent websites when the user desires to learn more about a particular 
-     pepper or hot sauce.
+    
+3    It would be nice for the site to link to other pertinent websites when the user desires to learn more about a particular 
+     pepper or hot sauce.  
+
+
      Estimated time to completion: 7 hrs  
 
      Actual time to completion: 9 hrs  
+
+4    The site definitely needs to have scoville ratings for the heat intensity of different hot sauces and peppers. It would 
+     be cute if if there were little chili peppers to rate the heat like they have at Thai restaurants.  
+     Estimated time to completion: 4 hrs  
+
+     Actual time to completion: 3 hrs  
+
+5    It would be informative to include pictures of hot sauces and peppers in the tables.  This would make identification of 
+    them by site-visitors in the real world much easier.  
+    Estimated time to completion: 4 hrs  
+
+     Actual time to completion: 3 hrs  
+
 
 
 ### Challenges
