@@ -20,11 +20,28 @@ Data on hot sauces, peppers, and hot sauce companies was collected and assembled
 
 ### Tools
 
-A variety of tools were used to build this website. We utilized standard Hypertext Markup Language (HTML) to build the entire site, Cascading Style Sheets (CSS) and the Bootstrap content delivery network for page formatting and styling and JavaScript and jQuery, a JavaScript library which was imported in the HTML, for display of the Scoville pepper image scale and table sorting. Several UI elements, such as the navigation bar and member profiles, were also implemented using Bootstrap. Bootstrap was also critical to the pagination, overall layout and searchability of the tables using the Bootstrap/DataTables integration. For the table-sorting we elected to use a custom javascript sort function that was able to sort all columns in ascending/descending order both alphabetically and numerically. The sorting function also has the capability of sorting by data-value attributes stored in the table-row tags to allow for sorting of images and other column entries that defy usual numeric or alphabetical sorting. The sorting function was linked to the bootstrap-acquired sorting glyphicon buttons in the table headers via jQuery based click-handlers. Search functionality for a specific term within our tables was also enabled with bootstrap. Git/Github was also used for source code control and maintenance. Major code modifications were created and tested on development branches before being merged with the github master branch. Issues were also monitored via the github issue tracker and our group effectively communicated using a github integrated slack channel. The website, www.favicon-generator.org, was also used to generate a site-specific favicon tab image. Parallax scrolling on the splash page was made possible with pagePiling.js. This is a JavaScript library that easily allows the implementation of page scrolling, which was done with jQuery.
+A variety of tools were used to build this website. We utilized standard Hypertext Markup Language (HTML) to build the entire site, Cascading Style Sheets (CSS) and the Bootstrap content delivery network for page formatting and styling and JavaScript and jQuery, a JavaScript library which was imported in the HTML, for display of the Scoville pepper image scale and table sorting. Several UI elements, such as the navigation bar and member profiles, were also implemented using Bootstrap. Bootstrap was also critical to the pagination, overall layout and searchability of the tables using the Bootstrap/DataTables integration. For the table-sorting we elected to use a custom javascript sort function that was able to sort all columns in ascending/descending order both alphabetically and numerically. The sorting function also has the capability of sorting by data-value attributes stored in the table-row tags to allow for sorting of images and other column entries that defy usual numeric or alphabetical sorting. The sorting function was linked to the bootstrap-acquired sorting glyphicon buttons in the table headers via jQuery based click-handlers. Search functionality for a specific term within our tables was also enabled with bootstrap. Git/Github was also used for source code control and maintenance. Major code modifications were created and tested on development branches before being merged with the github master branch. Issues were also monitored via the github issue tracker and our group effectively communicated using a github integrated slack channel. The website, www.favicon-generator.org, was also used to generate a site-specific favicon tab image. Parallax scrolling on the splash page was made possible with pagePiling.js. This is a JavaScript library that easily allows the implementation of page scrolling, which was done with jQuery.  The website http://www.planitpoker.com/ was also (retroactively) used to manage user-stories. As aspiring extreme-programmers we sought the implementation of user defined stories to guide the development of the site. Developing through the use of stories should maintain close contact between developers and customers and allow for the efficient iteration toward an mutually understood end-product.  The planitpoker site could be very useful to this end as it allows for story creation, ranking, and time estimation and tracking.  
 
 ### Hosting
 
 The site is hosted using github pages at the URL: d-wags.github.io. The domain name hotsaucemanifesto.me was acquired from namecheap.com and linked to the site by including a CNAME file in the public repository of the same name. DNS records for both github and the repo itself also had to be added on Namecheap for the domain to redirect correctly.
+
+### User Stories
+
+1    It would be convenient when searching if the HTML tables were sortable. Sorting would ideally occur on any column in 
+     ascending/descending order.
+     Estimated time to completion: 4 hrs
+     Actual time to completion: 5 hrs.
+
+2    An eye-catching index page that piques the user's interest when they initially land on the site encouraging them to 
+     further explore.
+     Estimated time to completion: 4 hrs
+     Actual time to completion: 4 hrs.
+
+3    It would be nice for the site to link to other pertinent websites when the user desires to learn more about a particular 
+     pepper or hot sauce.
+     Estimated time to completion: 7 hrs
+     Actual time to completion: 9 hrs.
 
 ### Challenges
 
