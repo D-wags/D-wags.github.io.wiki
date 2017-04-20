@@ -70,7 +70,9 @@ The site is hosted using github pages at the URL: d-wags.github.io. The domain n
 
     Actual time to completion: 3 hrs  
 
+### Backend
 
+The backend of our website was implemented at the final stages of this project with Flask. Flask is a microframework for Python that is based on the Werkzeug toolkit and Jinja2 engine. It acts as an http rerouter, allowing us to host on Digital Ocean. While our pages are still static, they are routed by a single python script, making it convenient to run. A framework like Flask would be especially useful for dynamic webpages, where routing pages could be automated. If time permit, in the future we could easily turn our static website into a dynamic one with the Flask framework by webscraping information on hot sauces, peppers, and brands and storing them into a SQL databases and utilizing SQLAlchemy with Flask. We would be able to simply write backend scripts using Python.
 
 ### Challenges
 
