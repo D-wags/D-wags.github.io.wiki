@@ -24,7 +24,7 @@ A variety of tools were used to build this website. We utilized standard Hyperte
 
 ### Hosting
 
-The site is hosted using github pages at the URL: d-wags.github.io. The domain name hotsaucemanifesto.me was acquired from namecheap.com and linked to the site by including a CNAME file in the public repository of the same name. DNS records for both github and the repo itself also had to be added on Namecheap for the domain to redirect correctly.
+The site is hosted using Github pages at the URL: d-wags.github.io. The domain name hotsaucemanifesto.me was acquired from namecheap.com and linked to the site by including a CNAME file in the public repository of the same name. DNS records for both Github and the repo itself also had to be added on Namecheap for the domain to redirect correctly. In the last part of this project, the site was deployed to Digital Ocean instead of Github pages. Github pages only allows the hosting of static websites, so switching to Digital Ocean would be more beneficial for us if we ever decided to make our site dynamic. Digital Ocean is a cloud infrastructure provider and we easily set up a cloud server to host our website. Deploying on Digital Ocean was done with the same Namecheap DNS as before. Droplets on Digital Ocean are VPSs or virtual private servers that runs part of the larger server's resources and its own copy of the chosen operating system.
 
 ### User Stories
 
