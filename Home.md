@@ -16,7 +16,7 @@ The site is easily navigable with the table, about and splash pages all being ac
 
 ### Data Collection
 
-Data on hot sauces, peppers, and hot sauce companies was collected and assembled from a number of sites, notable wikipedia, company websites such as http://www.huyfong.com/, and reputable hot sauce enthusiast blogs such as http://www.worldhottesthotsauce.com/. Since we did not utilize a web scraper and database, we had to browse the web and visit the website of each hot sauce and brand. In the future, we are hoping to incorporate a web scraper and database in order to collect and store data effectively. This would also allow the site to be dynamic.
+Data on hot sauces, peppers, and hot sauce companies was collected and assembled from a number of sites, notable wikipedia, company websites such as http://www.huyfong.com/, and reputable hot sauce enthusiast blogs such as http://www.worldhottesthotsauce.com/. Data for the 3 tables included types of peppers, hot sauces and hot-sauce companies with associated pictures and info regarding the origin, history, and culinary applications of the peppers and hot sauces featured on the site. Since we did not utilize a web scraper and database, we had to browse the web and visit the website of each hot sauce and brand. In the future, we are hoping to incorporate a web scraper and database in order to collect and store data effectively. This would also allow the site to be dynamic. 
 
 ### Tools
 
